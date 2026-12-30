@@ -1,0 +1,24 @@
+# ---- Private: never upload (your real home, family and the source video) ----
+*.mp4
+*.mov
+study/
+granny*.jpeg
+*.heic
+
+# ---- Not ours to share (copyrighted) ----
+iOS-26-Ringtones/
+app/public/ringtones/*
+!app/public/ringtones/PUT YOUR RINGTONES HERE.txt
+app/public/music/*
+!app/public/music/README.txt
+
+# ---- Too big for GitHub: the local chat AI's model files (~280 MB, see README for how to get them) ----
+ai/
+
+# ---- Build output, dependencies, local tools ----
+node_modules/
+app/dist/
+*.log
+tools/autosync.log
+.DS_Store
+Thumbs.db

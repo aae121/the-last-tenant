@@ -1,0 +1,10 @@
+Your own phone ringtones go in this folder.
+
+1. Copy ringtone files you own into this folder.
+   Works with: M4R (iPhone ringtones), M4A, MP3, WAV, OGG, AAC, FLAC, OPUS.
+2. In the game, open the phone (I) > Settings > Ringtone.
+   Your files are listed under MY RINGTONES. Tap one to hear it and pick it.
+3. When anyone calls (Mom, the bros...), the phone rings with the one you picked.
+
+No rebuild needed: new files show up the next time you open the Ringtone screen.
+These files stay on this PC. They are yours, not part of the game.
